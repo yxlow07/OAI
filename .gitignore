@@ -1,0 +1,15 @@
+# Ignore everything by default
+*
+
+# Except Python files
+!*.py
+!*.ipynb
+
+# And necessary git/repo files
+!.gitignore
+!.gitkeep
+!README.md
+!LICENSE
+
+# Allow directories to be traversed
+!*/
